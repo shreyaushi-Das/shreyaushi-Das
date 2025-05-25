@@ -1,16 +1,40 @@
-## Hi there 👋
+##  Hi, I'm Shreyaushi!
 
-<!--
-**shreyaushi-Das/shreyaushi-Das** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech IT Student | 💻 Future DevOps & Cybersecurity Engineer | 🚀 Career-Driven Learner
+---
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full Stack Web Development (HTML, CSS, JS, React)
+- Python for CS50 & Backend
+- Cloud, DevOps, and Cybersecurity 
+- DSA in Java
+
+---
+
+## 🛠️ Tech Stack (In Progress)
+
+- 💻 Languages: Python, Java, C
+- 🌐 Web: HTML, CSS
+- ☁️ Cloud & DevOps: GitHub, Linux, AWS (starting soon)
+- 🧠 Tools: VS Code, Git
+
+---
+
+## 🎯 Goals
+
+- 🔭 Build impactful IT projects (Web + Cloud)
+- 📚 Master DevOps and Cybersecurity domains
+- 💼 Land a 20+ LPA tech job by 4th year
+- 📈 Grow consistently with discipline and clarity
+
+---
+
+## 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/shreyaushi-das-/)
+- [GitHub](https://github.com/shreyaushi-Das)
+
+---
+
+> “Consistency beats talent when talent doesn’t work hard.” — Let's keep building 🚀
