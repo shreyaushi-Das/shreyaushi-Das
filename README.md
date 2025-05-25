@@ -25,7 +25,6 @@
 
 - 🔭 Build impactful IT projects (Web + Cloud)
 - 📚 Master DevOps and Cybersecurity domains
-- 💼 Land a 20+ LPA tech job by 4th year
 - 📈 Grow consistently with discipline and clarity
 
 ---
