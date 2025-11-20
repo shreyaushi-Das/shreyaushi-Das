@@ -6,7 +6,6 @@
 ## 🌱 Currently Learning
 
 - Full Stack Web Development (HTML, CSS, JS, React)
-- Python for CS50 & Backend
 - Cloud, DevOps, and Cybersecurity 
 - DSA in Java
 
@@ -15,7 +14,7 @@
 ## 🛠️ Tech Stack (In Progress)
 
 - 💻 Languages: Python, Java, C
-- 🌐 Web: HTML, CSS
+- 🌐 Web: HTML, CSS,JavaScript
 - ☁️ Cloud & DevOps: GitHub, Linux, AWS (starting soon)
 - 🧠 Tools: VS Code, Git
 
