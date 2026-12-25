@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Shreyaushi Das: full stack, backend engineering, AI engineering"></p>
+<p align="center"><img src="banner.svg" width="100%" alt="Shreyaushi Das: full stack, backend engineering, AI engineering"></p>
 <p align="center">
 <a href="YOUR_LINKEDIN_LINK">LinkedIn</a> · <a href="YOUR_HASHNODE_LINK">Hashnode</a> · <a href="mailto:shreyaushid@gmail.com">Email</a> · <a href="YOUR_RESUME_LINK">Resume</a>
 </p>
 <p align="center"><b>B.Tech IT, MAKAUT (2024–2028) · Open to Summer 2027 internships</b></p>
-<img src="assets/now.svg" width="100%" alt="Now building ShrutiFM, growing PlaceD, practising DSA">
+<img src="now.svg" width="100%" alt="Now building ShrutiFM, growing PlaceD, practising DSA">
 
 ## 🌸 Skills
 
@@ -16,27 +16,27 @@
 | DevOps and tools | Docker, GitHub Actions (CI/CD), Git, Maven, Vercel |
 | Core | DSA, OOP, DBMS, Operating Systems, Computer Networks |
 
-<img src="assets/stack.svg" width="100%" alt="A request travelling from React to Spring Boot, PostgreSQL and Python AI">
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="stack.svg" width="100%" alt="A request travelling from React to Spring Boot, PostgreSQL and Python AI">
+<img src="divider.svg" width="100%" alt="">
 
 ## 🌸 Featured projects
 
-<img src="assets/schemy.svg" width="100%" alt="Schemy">
+<img src="schemy.svg" width="100%" alt="Schemy">
 
 **My part:** rule extraction and the rule engine that decides eligibility. [Code](https://github.com/Sheetal-cell/Schemy)
 
-<img src="assets/instantbi.svg" width="100%" alt="InstantBI">
+<img src="instantbi.svg" width="100%" alt="InstantBI">
 
 Natural language to SQL with live dashboards (Gemini API, PostgreSQL, Recharts). [Live demo](YOUR_INSTANTBI_LIVE_LINK) · [Code](https://github.com/shreyaushi-Das/Instant-BI)
 
-<img src="assets/sakshya.svg" width="100%" alt="Sakshya">
+<img src="sakshya.svg" width="100%" alt="Sakshya">
 
 Contract review with a bilingual voice assistant (React, Node.js, OpenAI API). [Live demo](YOUR_SAKSHYA_LIVE_LINK) · [Code](https://github.com/shreyaushi-Das/SAKSHYA-backend)
 
 ## 🌱 Blooming soon
 
-<img src="assets/blooming.svg" width="100%" alt="PlaceD and ShrutiFM, coming soon">
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="blooming.svg" width="100%" alt="PlaceD and ShrutiFM, coming soon">
+<img src="divider.svg" width="100%" alt="">
 
 ## 🏆 Achievements
 
@@ -49,7 +49,7 @@ Contract review with a bilingual voice assistant (React, Node.js, OpenAI API). [
 - Certifications: Machine Learning and IoT (NIT Jamshedpur), Python (NIELIT)
 - Technical writing on Hashnode, 500+ reader views
 
-## 🐼 My contribution garden
+## 🌸 My journey
 
-<img src="https://raw.githubusercontent.com/shreyaushi-Das/shreyaushi-Das/output/snake.svg" width="100%" alt="Contribution snake">
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by">
+<img src="journey.svg" width="100%" alt="My journey: MAKAUT and NSS, Sakshya, InstantBI, Schemy, ShrutiFM">
+<img src="footer.svg" width="100%" alt="Thanks for stopping by">
