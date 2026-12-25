@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Shreyaushi Das: full stack, backend engineering, AI engineering"></p>
 <p align="center">
-<a href="https://www.linkedin.com/in/shreyaushi-das-">LinkedIn</a> · <a href="https://shreyaushi.hashnode.dev/">Hashnode</a> · <a href="mailto:shreyaushid@gmail.com">Email</a> · <a href="YOUR_RESUME_LINK">Resume</a>
+<a href="https://www.linkedin.com/in/shreyaushi-das-">LinkedIn</a> · <a href="https://shreyaushi.hashnode.dev/">Hashnode</a> · <a href="mailto:shreyaushid@gmail.com">Email</a> ·
 </p>
 <p align="center"><b>B.Tech IT, MAKAUT (2024–2028) · Open to Summer 2027 internships</b></p>
 <img src="now.svg" width="100%" alt="Now building ShrutiFM, growing PlaceD, practising DSA">
