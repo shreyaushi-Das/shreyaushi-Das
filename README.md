@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="Shreyaushi Das: full stack, backend engineering, AI engineering"></p>
 <p align="center">
-<a href="YOUR_LINKEDIN_LINK">LinkedIn</a> · <a href="YOUR_HASHNODE_LINK">Hashnode</a> · <a href="mailto:shreyaushid@gmail.com">Email</a> · <a href="YOUR_RESUME_LINK">Resume</a>
+<a href="https://www.linkedin.com/in/shreyaushi-das-">LinkedIn</a> · <a href="https://shreyaushi.hashnode.dev/">Hashnode</a> · <a href="mailto:shreyaushid@gmail.com">Email</a> · <a href="YOUR_RESUME_LINK">Resume</a>
 </p>
 <p align="center"><b>B.Tech IT, MAKAUT (2024–2028) · Open to Summer 2027 internships</b></p>
 <img src="now.svg" width="100%" alt="Now building ShrutiFM, growing PlaceD, practising DSA">
@@ -27,11 +27,11 @@
 
 <img src="instantbi.svg" width="100%" alt="InstantBI">
 
-Natural language to SQL with live dashboards (Gemini API, PostgreSQL, Recharts). [Live demo](YOUR_INSTANTBI_LIVE_LINK) · [Code](https://github.com/shreyaushi-Das/Instant-BI)
+Natural language to SQL with live dashboards (Gemini API, PostgreSQL, Recharts). [Live demo](https://instant-bi-frontend.vercel.app/) · [Code](https://github.com/shreyaushi-Das/Instant-BI)
 
 <img src="sakshya.svg" width="100%" alt="Sakshya">
 
-Contract review with a bilingual voice assistant (React, Node.js, OpenAI API). [Live demo](YOUR_SAKSHYA_LIVE_LINK) · [Code](https://github.com/shreyaushi-Das/SAKSHYA-backend)
+Contract review with a bilingual voice assistant (React, Node.js, OpenAI API). [Live demo](https://sakshya-frontend.vercel.app/) · [Code](https://github.com/shreyaushi-Das/SAKSHYA-backend)
 
 ## 🌱 Blooming soon
 
